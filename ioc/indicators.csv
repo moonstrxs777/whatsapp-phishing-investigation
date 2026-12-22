@@ -1,1 +1,5 @@
-
+id,indicator_type,indicator_value,source,status,confidence,description
+IOC-001,domain,afsjj[.]buzz,WhatsApp Message,Suspicious,Medium,Suspicious domain distributed through WhatsApp
+IOC-002,url,REDACTED,WhatsApp Message,Unverified,Medium,Suspicious promotional URL
+IOC-003,ip_address,PENDING,Passive DNS,Pending,Unknown,Requires further investigation
+IOC-004,file_hash,NOT_AVAILABLE,Evidence,Unavailable,Unknown,No malicious file recovered
